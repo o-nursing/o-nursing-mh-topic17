@@ -410,7 +410,17 @@ document.addEventListener('DOMContentLoaded',function(){
     b.classList.add('on'); document.getElementById('tq-custom').value=''; });});
 });
 </script>
-</head>
+<style>
+#flashcard .fc-front{padding:0;display:flex;justify-content:flex-start;align-items:stretch;text-align:left;background:#fff;border-radius:15px;overflow:auto}
+#flashcard #fc-qnum{margin:0;background:#682039;color:white;border-bottom:4px solid #c5a05c;direction:rtl;font:bold 17px Tahoma;padding:19px;text-align:right}
+#flashcard #fc-qtitle{font:bold 24px/1.45 Georgia;color:#292339;padding:32px 24px 10px;overflow-wrap:anywhere}
+#flashcard .tap-hint{align-self:flex-start;margin:14px 20px;background:#77253e;color:#fff;border:none;font:16px Tahoma;border-radius:9px;padding:12px 17px;cursor:pointer}
+#flashcard #fc-src{order:4;margin:8px 18px 18px;text-align:right}
+#flashcard .ans-box p,.written p{font:17px/1.65 Arial;white-space:pre-line}
+#flashcard .ans-box p[dir=rtl]{border-top:1px solid #d7b772;padding-top:10px;text-align:right}
+.written{margin:12px auto;padding:14px;background:#fffaf4;border:1px solid #dbc7ab;border-radius:12px;color:#422e36;max-width:960px}
+.written summary{cursor:pointer;color:#76213b;font:bold 16px/1.6 Arial}.written details{padding:12px;border-top:1px solid #dccca9}.written p{color:#302d34}
+</style></head>
 <body>
 
 <div class="bg-pulse">
@@ -452,7 +462,7 @@ document.addEventListener('DOMContentLoaded',function(){
   <!-- =============== HOME =============== -->
   <section id="screen-home" class="screen active">
     <div class="wrap">
-      <div id="home" class="home-layout">
+      <details class="written"><summary>إجابات المقالي في المذكرة ‌ · ‌ ص 131 ‌ · ‌ س١٣ وس١٤</summary><details dir="ltr"><summary>13. List the six drug and alcohol disorders.</summary><p>Acute intoxication, harmful use, dependence, withdrawal state, psychotic disorder and amnesic disorder.</p><small>Memo pp. 127</small></details><details dir="ltr"><summary>14. Define: Drug and alcohol misuse.</summary><p>Drug or alcohol misuse is a pattern of use that adversely affects health or social functioning.</p><small>Memo pp. 126</small></details></details><div id="home" class="home-layout">
       <aside class="tq-side" id="tq-side">
         <span class="sel-count" id="sel-count">4 أقسام محددة</span>
         <div class="tq-group"><div class="tq-label">نوع الاختبار</div>
@@ -638,10 +648,7 @@ document.addEventListener('DOMContentLoaded',function(){
             <div class="qnum" id="fc-qnum">Q1</div>
             <div class="qtitle" id="fc-qtitle">Question</div>
             <div class="fc-src" id="fc-src"></div>
-            <div class="tap-hint">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M4 10a8 8 0 0114-5M20 14a8 8 0 01-14 5"/></svg>
-              دوس على الكارت عشان تشوف الإجابة
-            </div>
+            <button type="button" class="tap-hint">اعرض الإجابة</button>
           </div>
           <div class="fc-face fc-back" id="fc-answer"></div>
         </div>
@@ -834,7 +841,7 @@ const QUESTIONS = [
   "correct": 2,
   "hint": "Look for the realistic statement mixing hope and fear.",
   "explain": "الإجابة (c): المريض واقعي — مبسوط وحزين ومتحمس وخايف، وعارف إنه لازم يشتغل بجد وإن مش كل الناس هتساعده زي المجموعة. ده تكيّف فعّال.",
-  "src": "Transferred from the memo — Topic 17 question page (Q4)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q5",
@@ -850,7 +857,7 @@ const QUESTIONS = [
   "correct": 3,
   "hint": "The patient is leaving without discharge; who must be called?",
   "explain": "أهم تصرف تمريضي: الاتصال بالمشرفة على التمريض (nursing supervisor) بعد مناقشة مخاوف المريض.",
-  "src": "Transferred from the memo — Topic 17 question page (Q5)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q11",
@@ -865,8 +872,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Recall the harmful limit for women.",
-  "explain": "الشرب الضار عند الستات أكتر من 35 وحدة في الأسبوع حسب الكتاب.",
-  "src": "Transferred from the memo — Topic 17 question page (Q11)"
+  "explain": "Harmful drinking – men consume over 50 units and women over 35 units weekly. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-MCQ-Q12",
@@ -881,8 +888,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Recall the binge definition.",
-  "explain": "Binge drinking يعني شرب ضعف الحد الآمن من الوحدات في يوم واحد.",
-  "src": "Transferred from the memo — Topic 17 question page (Q12)"
+  "explain": "Binge drinking – consuming double the safe limit of units in one day. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-MCQ-Q14",
@@ -898,7 +905,7 @@ const QUESTIONS = [
   "correct": 1,
   "hint": "Opiates sedate; stimulants agitate.",
   "explain": "الأفيونات بتسبب نعاس، والمنشطات بتسبب قلق وعدم راحة.",
-  "src": "Transferred from the memo — Topic 17 question page (Q14)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q15",
@@ -914,7 +921,7 @@ const QUESTIONS = [
   "correct": 3,
   "hint": "Recall the risk factors list.",
   "explain": "كلها عوامل خطر: توفر المادة وضغط الأصدقاء والتاريخ العائلي.",
-  "src": "Transferred from the memo — Topic 17 question page (Q15)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q16",
@@ -930,7 +937,7 @@ const QUESTIONS = [
   "correct": 3,
   "hint": "Recall the management list.",
   "explain": "كلها موصى بيها: إزالة السموم الحادة والعلاج المعزز للدافعية وتقليل الضرر.",
-  "src": "Transferred from the memo — Topic 17 question page (Q16)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q17",
@@ -945,8 +952,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the four drug types.",
-  "explain": "الأفيونات واحدة من أنواع المخدرات الأربعة في المحاضرة.",
-  "src": "Transferred from the memo — Topic 17 question page (Q17)"
+  "explain": "The effect of a substance depends on the type of drug; opiates can cause drowsiness whereas stimulants can cause restlessness. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-MCQ-Q18",
@@ -961,8 +968,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the general consequences.",
-  "explain": "سوء الاستخدام ممكن يسبب اضطرابات في الوعي والإدراك.",
-  "src": "Transferred from the memo — Topic 17 question page (Q18)"
+  "explain": "Disturbances of consciousness and perception. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-MCQ-Q19",
@@ -977,8 +984,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the risk factors list.",
-  "explain": "وجود اضطراب نفسي مصاحب عامل خطر لسوء استخدام المواد.",
-  "src": "Transferred from the memo — Topic 17 question page (Q19)"
+  "explain": "The causes of substance misuse are not clear though there are risk factors that may increase an individual&#x27;s vulnerability: (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-MCQ-Q20",
@@ -994,7 +1001,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the life-events risk factor.",
   "explain": "الإساءة في الطفولة والفقد أحداث حياتية بتزود القابلية لسوء الاستخدام.",
-  "src": "Transferred from the memo — Topic 17 question page (Q20)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-MCQ-Q21",
@@ -1009,8 +1016,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Which one belongs to management, not post-detox psychology?",
-  "explain": "إزالة السموم الحادة تدخل علاجي عام، مش تدخل نفسي بعد الديتوكس؛ الباقي تدخلات نفسية.",
-  "src": "Transferred from the memo — Topic 17 question page (Q21)"
+  "explain": "Acute detoxification. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-TF-Q25",
@@ -1020,7 +1027,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the general consequences.",
   "explain": "صح — سوء الاستخدام ممكن يؤدي لهلاوس وضلالات وضعف في الذاكرة والوظائف المعرفية.",
-  "src": "Transferred from the memo — Topic 17 question page (Q25)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-TF-Q26",
@@ -1029,8 +1036,8 @@ const QUESTIONS = [
   "q": "Contingency approaches use incentives to change behavior.",
   "correct": true,
   "hint": "Recall the contingency definition.",
-  "explain": "صح — أساليب إدارة التعزيز بتستخدم الحوافز لتغيير السلوك.",
-  "src": "Transferred from the memo — Topic 17 question page (Q26)"
+  "explain": "Contingency approaches – using incentives to change behavior. (Memo p.129 | PDF p.130)",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-TF-Q27",
@@ -1040,7 +1047,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the risk factors list.",
   "explain": "صح — التاريخ العائلي من عوامل الخطر.",
-  "src": "Transferred from the memo — Topic 17 question page (Q27)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "L-T17-Written-Q28",
@@ -1050,7 +1057,7 @@ const QUESTIONS = [
   "model": "Compulsion to take the drug or alcohol; adverse impact upon the individual's social functioning; tolerant to the drug or alcohol (needs a larger dose for the same effect); difficulty in controlling drug or alcohol use; stopping use can cause withdrawal symptoms.",
   "hint": "List the five signs of dependency.",
   "explain": "Compulsion to take the drug or alcohol; adverse impact upon the individual's social functioning; tolerant to the drug or alcohol (needs a larger dose for the same effect); difficulty in controlling drug or alcohol use; stopping use can cause withdrawal symptoms.",
-  "src": "Transferred from the memo — Topic 17 question page (Q28)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "L-T17-Written-Q29",
@@ -1060,7 +1067,7 @@ const QUESTIONS = [
   "model": "Hazardous drinking: men between 22 and 50 units and women between 15 and 35 units weekly. Harmful drinking: men over 50 units and women over 35 units weekly. Binge drinking: consuming double the safe limit of units in one day.",
   "hint": "List the three types with the unit limits for men and women.",
   "explain": "Hazardous drinking: men between 22 and 50 units and women between 15 and 35 units weekly. Harmful drinking: men over 50 units and women over 35 units weekly. Binge drinking: consuming double the safe limit of units in one day.",
-  "src": "Transferred from the memo — Topic 17 question page (Q29)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "L-T17-Written-Q30",
@@ -1070,7 +1077,7 @@ const QUESTIONS = [
   "model": "Acute detoxification; motivational enhancement therapy; cognitive behavior therapy; abstinence; social learning strategies; harm reduction strategies; self-help groups; medication to manage cravings.",
   "hint": "List the eight recommended management interventions.",
   "explain": "Acute detoxification; motivational enhancement therapy; cognitive behavior therapy; abstinence; social learning strategies; harm reduction strategies; self-help groups; medication to manage cravings.",
-  "src": "Transferred from the memo — Topic 17 question page (Q30)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "L-T17-Written-Q31",
@@ -1080,7 +1087,7 @@ const QUESTIONS = [
   "model": "Build a collaborative and therapeutic relationship; motivational and brief intervention work; guided self-help; harm reduction; coping strategy work; health promotion; family and couples work; contingency approaches using incentives to change behavior.",
   "hint": "List the psychological interventions delivered after detoxification.",
   "explain": "Build a collaborative and therapeutic relationship; motivational and brief intervention work; guided self-help; harm reduction; coping strategy work; health promotion; family and couples work; contingency approaches using incentives to change behavior.",
-  "src": "Transferred from the memo — Topic 17 question page (Q31)"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-01",
@@ -1095,8 +1102,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the definition.",
-  "explain": "الأثر الضار ممكن يكون جسدي أو اجتماعي أو نفسي.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "Drug and alcohol misuse is where an individual&#x27;s drug and/or alcohol use has a harmful impact, which can relate to physical, social and psychological harms. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-02",
@@ -1111,8 +1118,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Misuse and dependency are not the same.",
-  "explain": "سوء الاستخدام مش معناه اعتماد بالضرورة.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "The individual may or may not be dependent on the drug/s or alcohol. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-03",
@@ -1127,8 +1134,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the five signs.",
-  "explain": "الإحساس القهري إنه لازم ياخد المخدر أو الكحول من علامات الاعتماد.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "Compulsion to take the drug or alcohol. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-04",
@@ -1144,7 +1151,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the tolerance explanation.",
   "explain": "التحمّل يعني محتاج جرعة أكبر عشان يوصل لنفس الأثر.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-05",
@@ -1160,7 +1167,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the five signs.",
   "explain": "صعوبة التحكم في الاستخدام من علامات الاعتماد الخمسة.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-06",
@@ -1175,8 +1182,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the fifth sign.",
-  "explain": "لو وقّف ممكن تظهر أعراض انسحاب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "Stopping their drug or alcohol use can cause withdrawal symptoms. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-07",
@@ -1192,7 +1199,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the five signs.",
   "explain": "الأثر السلبي على الأداء الاجتماعي من علامات الاعتماد.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-08",
@@ -1208,7 +1215,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the four drug types.",
   "explain": "أنواع المخدرات الأربعة: أفيونات ومنشطات ومهلوسات وقنّب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-09",
@@ -1224,7 +1231,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the hazardous limits.",
   "explain": "الشرب الخطر عند الرجال من 22 لـ 50 وحدة في الأسبوع حسب الكتاب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-10",
@@ -1240,7 +1247,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the hazardous limits.",
   "explain": "الشرب الخطر عند الستات من 15 لـ 35 وحدة في الأسبوع حسب الكتاب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-11",
@@ -1255,8 +1262,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the harmful limits.",
-  "explain": "الشرب الضار عند الرجال أكتر من 50 وحدة في الأسبوع حسب الكتاب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "Harmful drinking – men consume over 50 units and women over 35 units weekly. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-12",
@@ -1271,8 +1278,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the six disorders.",
-  "explain": "التسمم الحاد واحد من الاضطرابات الستة.",
-  "src": "v5 p.163 — 1. Definition & Dependency"
+  "explain": "Acute intoxication. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-13",
@@ -1288,7 +1295,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the six disorders.",
   "explain": "الاضطرابات الستة: تسمم حاد واستخدام ضار واعتماد وانسحاب واضطراب ذهاني واضطراب فقدان ذاكرة.",
-  "src": "v5 p.163 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-14",
@@ -1303,8 +1310,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the opiates versus stimulants example.",
-  "explain": "أثر المادة بيعتمد على نوع المخدر: الأفيونات تنعّس والمنشطات تقلق.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "explain": "The effect of a substance depends on the type of drug; opiates can cause drowsiness whereas stimulants can cause restlessness. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-15",
@@ -1319,8 +1326,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the general consequences.",
-  "explain": "اضطرابات الوعي والإدراك من نتائج سوء الاستخدام العامة.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "explain": "Disturbances of consciousness and perception. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-16",
@@ -1336,7 +1343,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Check which list neglect sits in.",
   "explain": "الإهمال وضرر الصحة والأداء الاجتماعي من نتائج سوء الاستخدام.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-17",
@@ -1352,7 +1359,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall the general consequences.",
   "explain": "الانسحاب الجسدي والنفسي من نتائج سوء الاستخدام.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-18",
@@ -1367,8 +1374,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the risk factors introduction.",
-  "explain": "الأسباب مش واضحة، لكن عوامل خطر بتزود القابلية.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "explain": "The causes of substance misuse are not clear though there are risk factors that may increase an individual&#x27;s vulnerability: (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-19",
@@ -1383,8 +1390,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the six risk factors.",
-  "explain": "ضغط الأصدقاء من عوامل الخطر.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "explain": "Peer pressure. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-20",
@@ -1399,8 +1406,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Check which list stress sits in.",
-  "explain": "المواقف الضاغطة من عوامل الخطر.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "explain": "The causes of substance misuse are not clear though there are risk factors that may increase an individual&#x27;s vulnerability: (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-21",
@@ -1415,8 +1422,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the six risk factors.",
-  "explain": "توفر المادة من عوامل الخطر.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "explain": "The causes of substance misuse are not clear though there are risk factors that may increase an individual&#x27;s vulnerability: (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-22",
@@ -1431,8 +1438,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the management list.",
-  "explain": "إزالة السموم الحادة أول تدخلات العلاج الموصى بيها.",
-  "src": "v5 p.164 — 4. Management"
+  "explain": "Acute detoxification. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-23",
@@ -1447,8 +1454,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the medication purpose.",
-  "explain": "الأدوية للتحكم في الرغبة الشديدة.",
-  "src": "v5 p.164 — 4. Management"
+  "explain": "Medication – manage cravings. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-24",
@@ -1464,7 +1471,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Check which list they sit in.",
   "explain": "مجموعات المساعدة الذاتية واستراتيجيات التعلم الاجتماعي من تدخلات العلاج.",
-  "src": "v5 p.164 — 4. Management"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-25",
@@ -1480,7 +1487,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Both appear in the same list.",
   "explain": "الامتناع التام وتقليل الضرر الاتنين في قائمة العلاج الموصى بيه.",
-  "src": "v5 p.164 — 4. Management"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-26",
@@ -1495,8 +1502,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the post-detox interventions.",
-  "explain": "بناء علاقة تعاونية وعلاجية من التدخلات النفسية بعد الديتوكس.",
-  "src": "v5 p.164 — 5. Psychological Interventions"
+  "explain": "Build a collaborative and therapeutic relationship. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-27",
@@ -1511,8 +1518,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Check which list they sit in.",
-  "explain": "المساعدة الذاتية الموجهة واستراتيجيات التكيف تدخلات نفسية بعد الديتوكس.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "explain": "As the mental health nurse will work in a variety of settings they may after the detoxification phase need to deliver different types of psychological interventions, which include: (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-28",
@@ -1527,8 +1534,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Check which list they sit in.",
-  "explain": "الشغل مع الأسرة والأزواج وتعزيز الصحة من التدخلات النفسية.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "explain": "As the mental health nurse will work in a variety of settings they may after the detoxification phase need to deliver different types of psychological interventions, which include: (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-29",
@@ -1543,8 +1550,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the contingency definition.",
-  "explain": "إدارة التعزيز بتستخدم الحوافز لتغيير السلوك.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "explain": "Contingency approaches – using incentives to change behavior. (Memo p.129 | PDF p.130)",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-GEN-30",
@@ -1560,7 +1567,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall who Al-Anon is for.",
   "explain": "Al-Anon مجموعة دعم لأسر مرضى الكحول، وزوجة المريض بتستفيد منها.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-31",
@@ -1576,7 +1583,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Recall who AA is for.",
   "explain": "AA مجموعات مساعدة ذاتية لمرضى الكحول والمريض يوافق يشارك فيها عند الخروج.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-32",
@@ -1591,8 +1598,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the delirium tremens warning signs.",
-  "explain": "ارتفاع الضغط وتغيرات مستوى الوعي والهلاوس تنبّه لاحتمال الهذيان الارتعاشي.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "explain": "Signs alerting the nurse to the potential for delirium tremens: hypertension, changes in level of consciousness (LOC), hallucinations. (Memo p.129 | PDF p.130)",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-GEN-33",
@@ -1607,8 +1614,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Recall the withdrawal interventions.",
-  "explain": "مراقبة العلامات الحيوية وتوجيه الواقع والتعامل العلاجي مع الهلاوس.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "explain": "Appropriate interventions for the patient in alcohol withdrawal: monitor vital signs; provide reality orientation as appropriate; address hallucinations therapeutically. (Memo p.129 | PDF p.130)",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-GEN-34",
@@ -1618,7 +1625,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Think about whether misuse requires dependency.",
   "explain": "غلط — سوء الاستخدام ضرر من الاستخدام حتى لو مفيش اعتماد؛ الاعتماد ليه خمس علامات.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-35",
@@ -1627,8 +1634,8 @@ const QUESTIONS = [
   "q": "Binge drinking is consuming double the safe limit of units in one day.",
   "correct": true,
   "hint": "Recall the binge definition.",
-  "explain": "صح — شرب ضعف الحد الآمن في يوم واحد.",
-  "src": "v5 p.163 — 1. Definition & Dependency"
+  "explain": "Binge drinking – consuming double the safe limit of units in one day. (Memo p.127 | PDF p.128)",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-GEN-36",
@@ -1637,8 +1644,8 @@ const QUESTIONS = [
   "q": "Harmful drinking in women is over 35 units weekly.",
   "correct": true,
   "hint": "Recall the harmful limits.",
-  "explain": "صح — أكتر من 35 وحدة في الأسبوع حسب الكتاب.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "explain": "Harmful drinking – men consume over 50 units and women over 35 units weekly. (Memo p.126 | PDF p.127)",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-GEN-37",
@@ -1648,7 +1655,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Opiates sedate; stimulants agitate.",
   "explain": "غلط — العكس: الأفيونات تنعّس والمنشطات تقلق وتعمل عدم راحة.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-38",
@@ -1658,7 +1665,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the general consequences.",
   "explain": "صح — ضعف الذاكرة والوظائف المعرفية من النتائج العامة.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-39",
@@ -1668,7 +1675,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the risk factors.",
   "explain": "صح — الاضطراب النفسي المصاحب عامل خطر.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-40",
@@ -1677,8 +1684,8 @@ const QUESTIONS = [
   "q": "Childhood abuse and loss are life events that increase vulnerability.",
   "correct": true,
   "hint": "Recall the life-events factor.",
-  "explain": "صح — الإساءة في الطفولة والفقد من أحداث الحياة.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "explain": "Life events – childhood abuse and loss. (Memo p.128 | PDF p.129)",
+  "src": "Memo p.128 | PDF p.129"
  },
  {
   "id": "T17-GEN-41",
@@ -1688,7 +1695,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the management list.",
   "explain": "صح — العلاج المعزز للدافعية من تدخلات العلاج الموصى بيها.",
-  "src": "v5 p.164 — 4. Management"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-42",
@@ -1698,7 +1705,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Recall the management list.",
   "explain": "غلط — العلاج المعرفي السلوكي من التدخلات الموصى بيها.",
-  "src": "v5 p.164 — 4. Management"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-43",
@@ -1708,7 +1715,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Check both lists.",
   "explain": "صح — تقليل الضرر موجود في قائمة العلاج وفي التدخلات النفسية بعد الديتوكس.",
-  "src": "v5 p.164 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-44",
@@ -1718,7 +1725,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the post-detox list.",
   "explain": "صح — التدخلات التحفيزية والموجزة بعد الديتوكس.",
-  "src": "v5 p.164 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-45",
@@ -1728,7 +1735,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Recall who each group is for.",
   "explain": "غلط — Al-Anon للأسرة، وAA للمريض نفسه.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-GEN-46",
@@ -1738,7 +1745,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Recall the withdrawal interventions.",
   "explain": "صح — التعامل مع الهلاوس بشكل علاجي مع مراقبة العلامات الحيوية وتوجيه الواقع.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "src": "Memo pp.126-130 | Topic 17"
  }
 ];
 const AM_MCQ = [];
@@ -1746,152 +1753,152 @@ const AM_QA = [
  {
   "id": "T17-CARD-01",
   "q": "What is drug and alcohol misuse?",
-  "a": "Use that has a harmful impact related to physical, social and psychological harms; the individual may or may not be dependent. — ضرر جسدي أو اجتماعي أو نفسي.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Use that has a harmful impact related to physical, social and psychological harms; the individual may or may not be dependent.\nضرر جسدي أو اجتماعي أو نفسي.",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-CARD-02",
   "q": "What are the five signs of dependency?",
-  "a": "Compulsion to take it; adverse impact on social functioning; tolerance; difficulty controlling use; withdrawal symptoms on stopping. — علامات الاعتماد الخمسة.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Compulsion to take it; adverse impact on social functioning; tolerance; difficulty controlling use; withdrawal symptoms on stopping.\nعلامات الاعتماد الخمسة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-03",
   "q": "What does tolerance mean?",
-  "a": "The person needs a larger dose to get the same effect. — جرعة أكبر لنفس الأثر.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "The person needs a larger dose to get the same effect.\nجرعة أكبر لنفس الأثر.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-04",
   "q": "⚠ Trap: is misuse the same as dependency?",
-  "a": "No — misuse is harmful use even without dependency; dependency shows the five signs. — سوء الاستخدام مش اعتماد بالضرورة.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "No — misuse is harmful use even without dependency; dependency shows the five signs.\nسوء الاستخدام مش اعتماد بالضرورة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-05",
   "q": "What are the four drug types in the lecture?",
-  "a": "Opiates, stimulants, hallucinogens, cannabis. — أنواع المخدرات الأربعة.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Opiates, stimulants, hallucinogens, cannabis.\nأنواع المخدرات الأربعة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-06",
   "q": "What is hazardous drinking?",
-  "a": "Men between 22 and 50 units and women between 15 and 35 units weekly (course-book limits). — الشرب الخطر.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Men between 22 and 50 units and women between 15 and 35 units weekly (course-book limits).\nالشرب الخطر.",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-CARD-07",
   "q": "What is harmful drinking?",
-  "a": "Men over 50 units and women over 35 units weekly (course-book limits). — الشرب الضار.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Men over 50 units and women over 35 units weekly (course-book limits).\nالشرب الضار.",
+  "src": "Memo p.126 | PDF p.127"
  },
  {
   "id": "T17-CARD-08",
   "q": "What is binge drinking?",
-  "a": "Consuming double the safe limit of units in one day. — ضعف الحد الآمن في يوم واحد.",
-  "src": "v5 p.163 — 1. Definition & Dependency"
+  "a": "Consuming double the safe limit of units in one day.\nضعف الحد الآمن في يوم واحد.",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-CARD-09",
   "q": "What are the six drug and alcohol disorders?",
-  "a": "Acute intoxication, harmful use, dependence, withdrawal state, psychotic disorder, amnesic disorder. — الاضطرابات الستة.",
-  "src": "v5 p.163 — 1. Definition & Dependency"
+  "a": "Acute intoxication, harmful use, dependence, withdrawal state, psychotic disorder, amnesic disorder.\nالاضطرابات الستة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-10",
   "q": "⚠ Trap: opiates vs stimulants — which sedates?",
-  "a": "Opiates can cause drowsiness; stimulants can cause restlessness. — الأفيونات تنعّس والمنشطات تقلق.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "a": "Opiates can cause drowsiness; stimulants can cause restlessness.\nالأفيونات تنعّس والمنشطات تقلق.",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-CARD-11",
   "q": "What can substance misuse generally lead to?",
-  "a": "Disturbances of consciousness and perception, damage to health and social functioning, neglect, physical and psychological withdrawal, hallucinations and delusions, memory and cognitive impairments. — النتائج العامة.",
-  "src": "v5 p.163 — 2. Clinical Features & Consequences"
+  "a": "Disturbances of consciousness and perception, damage to health and social functioning, neglect, physical and psychological withdrawal, hallucinations and delusions, memory and cognitive impairments.\nالنتائج العامة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-12",
   "q": "What are the risk factors for substance misuse?",
-  "a": "Availability, peer pressure, co-morbid mental health disorder, stressful situations, family history, life events (childhood abuse and loss). — عوامل الخطر الستة.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "a": "Availability, peer pressure, co-morbid mental health disorder, stressful situations, family history, life events (childhood abuse and loss).\nعوامل الخطر الستة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-13",
   "q": "What management interventions are recommended?",
-  "a": "Acute detoxification, motivational enhancement therapy, cognitive behavior therapy, abstinence, social learning strategies, harm reduction, self-help groups, medication to manage cravings. — تدخلات العلاج الثمانية.",
-  "src": "v5 p.164 — 4. Management"
+  "a": "Acute detoxification, motivational enhancement therapy, cognitive behavior therapy, abstinence, social learning strategies, harm reduction, self-help groups, medication to manage cravings.\nتدخلات العلاج الثمانية.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-14",
   "q": "What is medication used for in misuse management?",
-  "a": "To manage cravings. — التحكم في الرغبة الشديدة.",
-  "src": "v5 p.164 — 4. Management"
+  "a": "To manage cravings.\nالتحكم في الرغبة الشديدة.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-15",
   "q": "What psychological interventions follow detox?",
-  "a": "Collaborative therapeutic relationship, motivational and brief intervention, guided self-help, harm reduction, coping strategy work, health promotion, family and couples work, contingency approaches. — التدخلات النفسية بعد الديتوكس.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "a": "Collaborative therapeutic relationship, motivational and brief intervention, guided self-help, harm reduction, coping strategy work, health promotion, family and couples work, contingency approaches.\nالتدخلات النفسية بعد الديتوكس.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-16",
   "q": "What are contingency approaches?",
-  "a": "Using incentives to change behavior. — حوافز لتغيير السلوك.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "a": "Using incentives to change behavior.\nحوافز لتغيير السلوك.",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-CARD-17",
   "q": "⚠ Trap: Al-Anon vs AA — who is each for?",
-  "a": "Al-Anon supports the family (e.g., the wife); AA community groups are self-help for the alcoholic patient himself, joined on discharge. — الأسرة مقابل المريض.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "a": "Al-Anon supports the family (e.g., the wife); AA community groups are self-help for the alcoholic patient himself, joined on discharge.\nالأسرة مقابل المريض.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-18",
   "q": "What signs warn of delirium tremens?",
-  "a": "Hypertension, changes in level of consciousness (LOC), hallucinations. — علامات الهذيان الارتعاشي.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "a": "Hypertension, changes in level of consciousness (LOC), hallucinations.\nعلامات الهذيان الارتعاشي.",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-CARD-19",
   "q": "What are the alcohol-withdrawal interventions?",
-  "a": "Monitor vital signs; provide reality orientation as appropriate; address hallucinations therapeutically. — تدخلات الانسحاب.",
-  "src": "v5 p.165 — 5. Psychological Interventions"
+  "a": "Monitor vital signs; provide reality orientation as appropriate; address hallucinations therapeutically.\nتدخلات الانسحاب.",
+  "src": "Memo p.129 | PDF p.130"
  },
  {
   "id": "T17-CARD-20",
   "q": "Are the causes of substance misuse clear?",
-  "a": "No — causes are not clear, but risk factors increase vulnerability. — الأسباب مش واضحة.",
-  "src": "v5 p.164 — 3. Risk Factors"
+  "a": "No — causes are not clear, but risk factors increase vulnerability.\nالأسباب مش واضحة.",
+  "src": "Memo p.127 | PDF p.128"
  },
  {
   "id": "T17-CARD-21",
   "q": "Which limits belong to men: hazardous and harmful?",
-  "a": "Hazardous 22–50 units weekly; harmful over 50 units weekly (course-book limits). — حدود الرجال.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Hazardous 22–50 units weekly; harmful over 50 units weekly (course-book limits).\nحدود الرجال.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-22",
   "q": "Which limits belong to women: hazardous and harmful?",
-  "a": "Hazardous 15–35 units weekly; harmful over 35 units weekly (course-book limits). — حدود الستات.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Hazardous 15–35 units weekly; harmful over 35 units weekly (course-book limits).\nحدود الستات.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-23",
   "q": "⚠ Trap: is acute detoxification a post-detox psychological intervention?",
-  "a": "No — detoxification is a management intervention; guided self-help, coping work and family work are the post-detox psychological ones. — الديتوكس علاج مش تدخل نفسي بعده.",
-  "src": "v5 p.164 — 5. Psychological Interventions"
+  "a": "No — detoxification is a management intervention; guided self-help, coping work and family work are the post-detox psychological ones.\nالديتوكس علاج مش تدخل نفسي بعده.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-24",
   "q": "What does the nurse do after the detoxification phase?",
-  "a": "Deliver psychological interventions in varied settings: relationship, motivation, guided self-help, harm reduction, coping, health promotion, family work, incentives. — دور الممرضة بعد الديتوكس.",
-  "src": "v5 p.164 — 5. Psychological Interventions"
+  "a": "Deliver psychological interventions in varied settings: relationship, motivation, guided self-help, harm reduction, coping, health promotion, family work, incentives.\nدور الممرضة بعد الديتوكس.",
+  "src": "Memo pp.126-130 | Topic 17"
  },
  {
   "id": "T17-CARD-25",
   "q": "What three harms can misuse relate to?",
-  "a": "Physical, social and psychological harms. — جسدي واجتماعي ونفسي.",
-  "src": "v5 p.162 — 1. Definition & Dependency"
+  "a": "Physical, social and psychological harms.\nجسدي واجتماعي ونفسي.",
+  "src": "Memo p.126 | PDF p.127"
  }
 ];
 
@@ -1966,7 +1973,7 @@ const ROUNDS_DATA = {"module":1,"groups":[]};
 const FC_SECTIONS = [
   {name:"Define / Short notes", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="D").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"Define / Short notes", src:q.src, special:false}))},
   {name:"List / Enumerate", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="L").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"List / Enumerate", src:q.src, special:false}))},
-  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p></div>', sec:"Flashcards", src:item.src, special:true}))},
+  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p>'+(item.badge?'<div dir=rtl style="color:#76213b;background:#faf1de;padding:8px;font-size:13px">'+esc(item.badge)+'</div>':'')+'</div>', sec:"Flashcards", src:item.src, special:true}))},
 ];;
 const allFcCards = [];
 FC_SECTIONS.forEach((sec, si) => sec.cards.forEach(c => allFcCards.push({...c, secIdx: si})));
@@ -2202,10 +2209,16 @@ function renderFcCard(){
   fcFlipped = false;
   $('flashcard').classList.remove('flipped');
   $('mark-row').classList.add('hidden');
-  $('fc-qnum').textContent = c.id.toUpperCase();
+  $('fc-qnum').textContent = 'الباب 17   •   ' + (fcIdx+1) + ' من ' + fcQueue.length;
   $('fc-qtitle').innerHTML = c.qHtml;
   $('fc-src').innerHTML = srcTag(c.src, c.special);
   $('fc-answer').innerHTML = c.aHtml;
+ const studyAnswer = $('fc-answer').querySelector('p');
+ if(c.special && studyAnswer && studyAnswer.textContent.includes('\n')){
+ const [english,...rest] = studyAnswer.textContent.split('\n');
+ studyAnswer.textContent=english;studyAnswer.dir='ltr';
+ const extra=document.createElement('p');extra.dir='rtl';extra.textContent=rest.join(' ');studyAnswer.after(extra);
+ }
   $('card-sec').textContent = c.sec;
   $('card-ext').classList.add('hidden');
   $('card-review').classList.toggle('hidden', !reviewIds.has(c.id));
